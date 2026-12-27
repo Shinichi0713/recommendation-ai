@@ -1,0 +1,25 @@
+{
+  "name": "tv-rpca",
+  "version": "1.0.0",
+  "description": "Total Variation Regularized RPCA (ADMM) in TypeScript, dependency-free",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "demo": "node dist/index.js",
+    "start": "npm run demo",
+    "clean": "rm -rf dist out"
+  },
+  "keywords": [
+    "rpca",
+    "tv-regularization",
+    "admm",
+    "background-subtraction",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.4.5"
+  }
+}
